@@ -1,0 +1,5 @@
+{
+  "name": "Daily Pulse",
+  "description": "A mobile-first daily task manager with focus mode.",
+  "requestFramePermissions": []
+}
